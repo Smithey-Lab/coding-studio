@@ -12,14 +12,14 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@aws-sdk/client-secrets-manager": "3.1173.0",
-    "@aws-sdk/lib-dynamodb": "3.1173.0"
+    "@aws-sdk/client-secrets-manager": "3.1184.0",
+    "@aws-sdk/lib-dynamodb": "3.1184.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.15.0",
-    "globals": "17.14.0",
-    "playwright-core": "1.65.1",
-    "prettier": "3.10.1"
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "playwright-core": "1.65.2",
+    "prettier": "3.10.2"
   }
 }
